@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smart To-Do</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1 class="main-title">📝 My Smart To-Do</h1>
+
+    <div class="input-box">
+        <input type="text" id="taskInput" placeholder="Enter task">
+        <input type="date" id="dateInput">
+        <input type="time" id="timeInput">
+        <button onclick="addTask()">Add</button>
+    </div>
+
+    <!-- Navigation Buttons -->
+    <div class="nav-container">
+        <button class="nav-btn" onclick="prevTask()">⏮ Previous</button>
+        <button class="next-btn" onclick="nextTask()">Next ⏭</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+</div>
+
+<audio id="alarmSound" src="https://www.soundjay.com/buttons/beep-01a.mp3"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
